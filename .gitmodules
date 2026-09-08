@@ -1,0 +1,9 @@
+[submodule "mobile"]
+	path = mobile
+	url = https://github.com/hungvult/HRM-mobile.git
+[submodule "web"]
+	path = web
+	url = https://github.com/hungvult/HRM-web.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/hungvult/HRM-backend.git
